@@ -1,2 +1,3 @@
 Linux adalah sistem operasi.
 Git adalah version control.
+Ini baris ketiga, tambahan dari dua baris pertama, perubahan ketiga.
