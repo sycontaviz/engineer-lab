@@ -2,11 +2,11 @@ Linux adalah sistem operasi.
 Git adalah version control.
 Ini baris ketiga, tambahan dari dua baris pertama, perubahan ketiga.
 
-<<<<<<< HEAD
+
 Baris dari main yang diubah.
 Baris dari main.
 Baris dari feature.
 
-=======
 Baris dari main.
->>>>>>> parent of 451b460 (modify line in main)
+edit di point feature
+feature-experiment
