@@ -1,0 +1,14 @@
+1. Shell adalah penerjemah antara user dan kernel. 
+	Jadi perintah yang diketik user di terminal diterima oleh shell
+ dan diterjemahkan dalam binary yang dipahami kernel. 
+kernel mengeksekusi dan mengirim respon pada shell, shell menerjemahkan 
+ke bentuk output di terminal.
+Jadi alurnya user-shell-kernel-hardware-kernel-shell-user (terminal)
+
+2. / adalah root, akar dari semua sistem di linux. Semua file berada dibawah /
+
+3. /home/putra/project dan home/putra/project
+perbedaannya yang pertama absolute path karena dimulai dari /
+yang kedua relativ path, karena itu posisi relatif terhadap pwd saat ini.
+
+
