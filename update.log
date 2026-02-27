@@ -1,3 +1,0 @@
-error: cannot refresh "firefox": snap "firefox"
-       has running apps (firefox), pids:
-       3699,3766,3880,3882,3921,3932,3980,4199,4531,4547,5010,5158,6409,9039,9077,9131,9244
