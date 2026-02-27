@@ -18,4 +18,4 @@ if [ ! -f "$LOG_FILE" ]; then
   exit 1
 fi
 
-grep "ERROR" "$LOG _FILE" | wc -l
+grep "ERROR" "$LOG_FILE" | wc -l
