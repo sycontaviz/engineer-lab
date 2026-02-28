@@ -18,4 +18,7 @@ if [ ! -f "$LOG_FILE" ]; then
   exit 1
 fi
 
-grep "ERROR" "$LOG_FILE" | wc -l
+ERROR_COUNT=$(grep -c "ERROR" "LOG_FILE")
+ echo "ERROR: $ERROR_COUNT"
+WARRNING_COUNT=$(grep -c "WARNING" "LOG_FILE")
+echo "WARNING: $WARNING_COUNT"
