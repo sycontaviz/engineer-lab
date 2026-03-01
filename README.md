@@ -5,7 +5,7 @@ Focus: log analysis and process monitoring.
 
 ## Project Structure
 
-- script/	-> executable bash scripts
+- scripts/	-> executable bash scripts
 - logs/		-> sample log files
 - experiments/	-> learning experiments
 - shared/	-> permission practice directory
