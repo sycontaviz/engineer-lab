@@ -5,3 +5,6 @@ result.txt
 
 #ignore temp
 temp/
+
+logs/secret.log
+shared/
