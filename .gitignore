@@ -1,1 +1,7 @@
-experiments/
+#ignore output files
+*.txt
+out.txt
+result.txt
+
+#ignore temp
+temp/
