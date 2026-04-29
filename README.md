@@ -22,3 +22,13 @@ Usage:
 
 ### monitor.sh
 Display basic process monitoring information.
+
+## Learning Approach
+
+This repository intentionally keeps early-stage experiments to show:
+- trial and error
+- iterative improvements
+- problem-solving process
+
+See:
+docs/evolution.md
